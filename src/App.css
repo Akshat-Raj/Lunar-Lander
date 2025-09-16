@@ -1,0 +1,48 @@
+body {
+  background-color: #0c0c1e;
+  color: white;
+  font-family: 'Courier New', Courier, monospace;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.app-container {
+  text-align: center;
+  position: relative;
+}
+
+canvas {
+  background-color: #000;
+  border: 2px solid #444;
+}
+
+.hud {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+
+.game-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.game-overlay button {
+  padding: 15px 30px;
+  font-size: 1.2em;
+  cursor: pointer;
+  border: 2px solid white;
+  background: transparent;
+  color: white;
+}
